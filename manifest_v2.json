@@ -5,8 +5,10 @@
     "name": "奶龙森林试炼",
     "description": "腕上竞技场生存游戏：摇杆移动、自动瞄准射击、翻滚闪避与能量冲击波，每波三选一强化，5波挑战古树王Boss。3种武器、元素强化、精灵伙伴与皮肤解锁，完全离线。",
     "preview": [
-      "media/f.webp",
-      "media/f.png"
+      "media/forestp1.webp",
+      "media/forestp2.webp",
+      "media/forestp3.webp",
+      "media/forestip.png"
     ],
     "icon": "media/icon.webp",
     "cover": "media/cover.webp",
