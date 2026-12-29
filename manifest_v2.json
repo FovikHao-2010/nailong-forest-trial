@@ -2,16 +2,16 @@
   "item": {
     "id": "io.github.fovikhao2010.foresttrial",
     "restype": "quick_app",
-    "name": "奶龙森林试炼",
-    "description": "腕上竞技场生存游戏：摇杆移动、自动瞄准射击、翻滚闪避与能量冲击波，每波三选一强化，5波挑战古树王Boss。3种武器、元素强化、精灵伙伴与皮肤解锁，完全离线。",
+    "name": "星芽森林试炼",
+    "description": "星芽森林试炼——手腕上的像素肉鸽。摇杆走位、自动瞄准打怪，史莱姆、蝙蝠、蜘蛛、石怪一波波来袭，每 5 波挑战古树王 Boss。简单/普通/困难三档难度，波次之间三选一强化：武器、护盾、精灵伙伴、元素弹任你搭配；四种星芽皮肤随波次解锁。完全离线，抬腕就能守一波森林。\n\n【原创说明】本应用名称、星芽小精灵形象及全部美术素材均为作者原创，未使用任何第三方 IP 的形象、名称或商标。",
     "preview": [
-      "media/forestp1.webp",
-      "media/forestp2.webp",
-      "media/forestp3.webp",
-      "media/forestip.png"
+      "media/preview1.webp",
+      "media/preview2.webp",
+      "media/preview3.webp",
+      "media/preview-ip.png"
     ],
-    "icon": "media/icon.webp",
-    "cover": "media/cover-v3.png",
+    "icon": "media/icon.png",
+    "cover": "media/cover-xingya.png",
     "author": [
       {
         "name": "z6wnhnr27s",
@@ -22,9 +22,15 @@
   "links": [],
   "downloads": {
     "xmrw6": {
-      "version": "1.3.2",
-      "file_name": "downloads/foresttrial.rpk",
-      "versionCode": 6
+      "version": "1.3.3",
+      "file_name": "downloads/xingya-forest-v1.3.3.rpk",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.3.3",
+          "content": "品牌更名为星芽森林试炼，图标与界面形象换为原创星芽小精灵，功能不变。"
+        }
+      ]
     }
   },
   "ext": {}
